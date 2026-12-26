@@ -1,5 +1,7 @@
 # KidZone, API
 
+**My graduation project (PFE) for a Bachelor's degree in Business Information Systems, 2023.**
+
 The server behind [KidZone](https://github.com/Habibamezguich/AngularBabysitting-project), a platform where parents find a student babysitter. It handles accounts, job offers, candidates and messages.
 
 ## What it covers
@@ -31,6 +33,6 @@ php artisan serve
 
 Create an empty MySQL database first and put its name in `.env`. Password-reset emails need your own mail settings there too.
 
-## Status
+## About this project
 
-Student project from 2023, no longer developed. It is made to run locally with the web app and is not a live service.
+This is the server half of KidZone, built for my degree together with the [web app](https://github.com/Habibamezguich/AngularBabysitting-project). It is made to run locally and is not a live service.
